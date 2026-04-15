@@ -29,7 +29,7 @@ spectrograms, trained model weights, and output plots — is available here,
 whats in this repo is a demo due to the size of all the audio recordings I
 wasn't able to upload to GitHub:
 
-**[Download Full Project (Google Drive)](YOUR_LINK_HERE)**
+**[Download Full Project (Google Drive)](https://drive.google.com/drive/folders/1fUDPfLllTGbqvu0wnWsJlsez6MTM66gP?usp=sharing)**
 
 The dataset contains:
 - 12,985 confirmed bat echolocation recordings (`echolocation_calls/`)
