@@ -48,6 +48,7 @@ place the folders as described below.
 
 ### 1. Install dependencies
 pip install -r requirements.txt
+- Installs libraries
 
 ### 2. Add your data
 Place .WAV recordings into the appropriate folders:
@@ -56,11 +57,11 @@ Place .WAV recordings into the appropriate folders:
 
 ### 3. Generate spectrograms
 python make_spectrograms.py
-Outputs 224×224 grayscale PNG spectrograms to `output/spectrograms/`.
+- Outputs 224×224 grayscale PNG spectrograms to `output/spectrograms/`.
 
 ### 4. Train the model
 python train_cnn.py\
-Outputs 5 diagnostic plots to `output/plots/` and saves the best model to `models/bat_model.keras`.
+- Outputs 5 diagnostic plots to `output/plots/` and saves the best model to `models/bat_model.keras`.
 
 ---
 
