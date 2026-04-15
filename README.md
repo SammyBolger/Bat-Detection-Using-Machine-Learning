@@ -36,14 +36,6 @@ The dataset contains:
 
 ---
 
-## This Repository
-
-This repo contains the full source code and 3 sample recordings to demonstrate
-the pipeline. To run on the full dataset, download it from the link above and
-place the folders as described below.
-
----
-
 ## How to Run
 
 ### 1. Install dependencies
@@ -60,7 +52,7 @@ python make_spectrograms.py
 - Outputs 224×224 grayscale PNG spectrograms to `output/spectrograms/`.
 
 ### 4. Train the model
-python train_cnn.py\
+python train_cnn.py
 - Outputs 5 diagnostic plots to `output/plots/` and saves the best model to `models/bat_model.keras`.
 
 ---
@@ -77,9 +69,8 @@ decibels and globally normalized to a fixed range so all images are comparable.
 Sandler et al. 2018) is used as a frozen feature extractor. A small
 classification head is trained on top to recognize bat call patterns.
 
-**Step 4 — Evaluation:** The model is tested on a held-out 20% split.
-Output includes a confusion matrix, ROC curve, precision-recall curve,
-training curves, and a sample spectrogram grid.
+**Step 4 — Evaluation:** The model is tested on a 80%/20% split.
+Output includes a confusion matrix and more.
 
 ---
 
