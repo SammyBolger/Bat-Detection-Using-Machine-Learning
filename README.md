@@ -75,8 +75,3 @@ classification head is trained on top to recognize bat call patterns.
 Output includes a confusion matrix and more.
 
 ---
-
-## References
-
-- Concordia Bat Project Technical Report (Ulness, 2025)
-- Sandler et al. (2018). [MobileNetV2: Inverted Residuals and Linear Bottlenecks.](https://arxiv.org/abs/1801.04381) CVPR.
