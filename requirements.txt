@@ -1,0 +1,8 @@
+numpy
+scipy
+matplotlib
+pandas
+Pillow
+soundfile
+scikit-learn
+tensorflow>=2.12
