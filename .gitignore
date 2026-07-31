@@ -1,0 +1,19 @@
+*.wav
+*.h5
+*.keras
+*.zip
+data/
+output/
+__pycache__/
+.venv/
+.claude/
+CLAUDE.md
+
+# external full-data mirror folder, must never be staged
+/bat_project/
+
+# keep the trained model deployed with the demo
+!models/bat_model.keras
+
+# keep the small bundled demo wav samples deployed with the demo
+!samples/*.wav

@@ -6,3 +6,4 @@ Pillow
 soundfile
 scikit-learn
 tensorflow>=2.12
+gradio

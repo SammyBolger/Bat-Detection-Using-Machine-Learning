@@ -2,6 +2,8 @@
 **Independent Study — Data Science & Machine Learning**
 Concordia College, Moorhead, Minnesota — Spring 2026
 
+**Live demo:** _[add Hugging Face Space link here once deployed]_
+
 Automated bat echolocation call detection from AudioMoth ultrasonic recordings.
 Converts raw WAV files into spectrogram images, then trains a MobileNetV2 CNN
 (transfer learning) to classify bat calls vs. background noise.
@@ -19,6 +21,29 @@ Converts raw WAV files into spectrogram images, then trains a MobileNetV2 CNN
 | No-bat recall | 97.5% |
 | Test set size | 6,634 images |
 | Training set size | ~26,500 images |
+
+![Confusion matrix](samples/confusion_matrix.png)
+![Training curves](samples/training_curves.png)
+
+---
+
+## Data
+
+This repo ships with a small set of examples so the demo (`app.py`) works out
+of the box without needing the full dataset:
+
+- **Samples in this repo** (`samples/`): 3 bat-call and 3 no-bat WAV clips,
+  2 example spectrograms per class, and the plots above.
+- **Full dataset** (33,167 labeled recordings): see
+  [Full Dataset & Trained Model](#full-dataset--trained-model) below.
+- **Trained weights**: bundled directly in this repo at
+  `models/bat_model.keras` (~11MB) — no separate download needed.
+
+### Example spectrograms
+
+| Bat call | Bat call | No-bat noise | No-bat noise |
+|---|---|---|---|
+| ![](samples/20250801_212000T__0ms_w0000.png) | ![](samples/20250801_212000T__1200ms_w0000.png) | ![](samples/20250801_203000T__0ms_w0000.png) | ![](samples/20250801_203000T__1200ms_w0000.png) |
 
 ---
 
@@ -73,5 +98,17 @@ classification head is trained on top to recognize bat call patterns.
 
 **Step 4 — Evaluation:** The model is tested on a 80%/20% split.
 Output includes a confusion matrix and more.
+
+---
+
+## Known Limitations
+
+**Train/val split leakage:** the current 80/20 split (`train_cnn.py`,
+`load_data()`) shuffles and splits at the individual spectrogram-image level,
+with no grouping by source recording. Since many WAV files (and their 0.5s
+spectrogram chunks) come from the same overnight recording session, it's
+likely some chunks from the same session land in both train and val, which
+can inflate validation accuracy. A `GroupShuffleSplit` keyed on recording
+session would fix this — not yet applied.
 
 ---
