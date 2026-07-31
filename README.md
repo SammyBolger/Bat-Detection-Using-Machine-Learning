@@ -2,7 +2,7 @@
 **Independent Study — Data Science & Machine Learning**
 Concordia College, Moorhead, Minnesota — Spring 2026
 
-**Live demo:** _[add Hugging Face Space link here once deployed]_
+**Live demo:** https://bat-detection.streamlit.app/
 
 Automated bat echolocation call detection from AudioMoth ultrasonic recordings.
 Converts raw WAV files into spectrogram images, then trains a MobileNetV2 CNN
