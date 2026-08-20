@@ -1,4 +1,4 @@
-# Bat Detection Using Machine Learning
+# Bat Echolocation Detection
 **Independent Study — Data Science & Machine Learning**
 Concordia College, Moorhead, Minnesota — Spring 2026
 
